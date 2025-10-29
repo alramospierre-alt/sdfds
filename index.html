@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sementes do Amanhã — Educação Ambiental</title>
+  <meta name="description" content="ONG Sementes do Amanhã — Educação ambiental e voluntariado perto de você.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="branding">
+      <img src="logo.png" alt="Logo Sementes do Amanhã" width="120" />
+      <h1>Sementes do Amanhã</h1>
+      <p class="tagline">Educação ambiental e voluntariado perto de você</p>
+    </div>
+
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#inicio" data-page="inicio">Início</a></li>
+        <li><a href="#projetos" data-page="projetos">Projetos</a></li>
+        <li><a href="#cadastro" data-page="cadastro">Cadastro / Doações</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" aria-live="polite">
+    <!-- Conteúdo inicial (Início) -->
+    <section id="inicio" class="pagina">
+      <h2>Sobre a ONG</h2>
+      <p>
+        A Sementes do Amanhã é uma organização sem fins lucrativos que promove
+        educação ambiental em escolas e comunidades, plantios urbanos e
+        oficinas de conscientização.
+      </p>
+
+      <div class="imagens-home">
+        <figure>
+          <img src="voluntarios.jpg" alt="Voluntários em ação" width="300">
+          <figcaption>Voluntários em mutirões de plantio</figcaption>
+        </figure>
+
+        <figure>
+          <img src="doacoes.jpg" alt="Doações recebidas" width="300">
+          <figcaption>Doações que fazem a diferença</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano"></span> Sementes do Amanhã — Todos os direitos reservados.</p>
+    <p><a href="#projetos" data-page="projetos">Conheça nossos projetos</a> • <a href="#cadastro" data-page="cadastro">Cadastre-se</a></p>
+  </footer>
+
+  <script src="spa.js"></script>
+  <script src="form.js"></script>
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
